@@ -1,0 +1,10 @@
+<resources>
+    <color name="background">#100D18</color>
+    <color name="surface">#1D1728</color>
+    <color name="accent">#B99AEF</color>
+    <color name="accent_dark">#8060BD</color>
+    <color name="text_primary">#F7F2FF</color>
+    <color name="text_secondary">#B8AEC7</color>
+    <color name="white">#FFFFFF</color>
+    <color name="launcher_background">#1F1426</color>
+</resources>
